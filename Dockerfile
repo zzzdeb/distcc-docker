@@ -6,9 +6,6 @@ ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
     && yes | apt-get install --no-install-recommends --no-install-suggests g++ clang distcc
 
-RUN apt-get update \
-    && yes | apt-get install --no-install-recommends --no-install-suggests clang-16
-
 RUN apt-get clean \
     && rm -rf /var/lib/apt/lists
 
